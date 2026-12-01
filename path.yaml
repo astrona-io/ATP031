@@ -14,7 +14,7 @@ metadata:
     the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -60,7 +60,7 @@ spec:
         - "Why Container Orchestration"
         - "Declarative Desired State"
         - "The CNCF And The Community"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS164
           repository: "https://github.com/astrona-io/ATS164"
@@ -75,7 +75,7 @@ spec:
         - "The Control Plane"
         - "Nodes, The Kubelet And The Container Runtime"
         - "Create Your First Cluster With kind"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS165
           repository: "https://github.com/astrona-io/ATS165"
@@ -90,7 +90,7 @@ spec:
         - "kubectl Basics"
         - "Objects And YAML Manifests"
         - "Namespaces, Labels And Selectors"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS166
           repository: "https://github.com/astrona-io/ATS166"
@@ -106,7 +106,7 @@ spec:
         - "Deployments, Rollouts And Rollbacks"
         - "Jobs, CronJobs And DaemonSets"
         - "Health Checks And Resources"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS167
           repository: "https://github.com/astrona-io/ATS167"
@@ -122,7 +122,7 @@ spec:
         - "Ingress And The Gateway API"
         - "ConfigMaps And Secrets"
         - "Volumes And Persistent Storage"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS168
           repository: "https://github.com/astrona-io/ATS168"
@@ -137,7 +137,7 @@ spec:
         - "Helm And Kustomize"
         - "GitOps With Flux"
         - "Observability And Autoscaling"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS169
           repository: "https://github.com/astrona-io/ATS169"
