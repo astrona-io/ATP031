@@ -1,0 +1,145 @@
+apiVersion: content.astrona.io/v1alpha1
+kind: TrainingPath
+metadata:
+  id: ATP031
+  slug: kubernetes-fundamentals
+  title: "Kubernetes Fundamentals"
+  description: >-
+    The Kubernetes Fundamentals track: one course per domain — why containers
+    need an orchestrator and how Kubernetes keeps the desired state, the
+    control plane and the nodes, kubectl and the API, workloads, networking,
+    configuration and storage, and delivering and running apps with Helm,
+    Kustomize, Flux and autoscaling — with readings, ungraded playgrounds and
+    graded hands-on labs on kind clusters that run on your own computer with
+    the Astrona CLI.
+  version: "0.1.0"
+  language: "en"
+  maturity: draft
+  authors:
+    - name: "Paris Nakita Kejser"
+      email: "paris@astrona.io"
+      company: "Astrona.io"
+  tags:
+    - "Kubernetes"
+    - "Cloud Native"
+    - "CNCF"
+  license: "Apache-2.0"
+
+spec:
+  audience: "Learners who finished the Foundation courses and have never run a Kubernetes cluster."
+  difficulty: "Beginner"
+
+  # Kubernetes Fundamentals is an Astrona course, not a certification exam.
+  # The domains and their weights below are Astrona's own. Each module maps
+  # to a competency of the Kubernetes and Cloud Native Associate (KCNA)
+  # curriculum, so the track is a bridge to KCNA preparation, not KCNA prep.
+  examPreparation:
+    enabled: false
+
+  prerequisites:
+    - "All Foundation courses: Linux, Networking, YAML & Config, Git, Docker and Podman Fundamentals."
+    - "A computer that can run the Astrona CLI with Docker or Podman, for the playgrounds and labs. One lab also needs QEMU."
+
+  learningOutcomes:
+    - "Explain why containers need an orchestrator, how controllers reconcile the desired state, and how the CNCF and its community build Kubernetes."
+    - "Describe the control plane and the node components, and create, use and delete a local cluster with kind."
+    - "Use kubectl to inspect, describe and debug objects, write YAML manifests, and organise objects with namespaces, labels and selectors."
+    - "Run Pods, Deployments with rollouts and rollbacks, Jobs, CronJobs and DaemonSets, and keep them healthy with probes, requests and limits."
+    - "Expose apps with Services, DNS and the Gateway API, configure them with ConfigMaps and Secrets, and keep data in persistent volumes."
+    - "Package apps with Helm and Kustomize, deliver them with Flux and GitOps, and scale them on metrics."
+
+  # One stage per domain. Weights follow the path's own domain plan and add
+  # up to 100. Each stage's learningOutcomes are the module titles of its
+  # repository; the repository manifest lists one module per entry.
+  stages:
+    - id: "ATP031-STG001"
+      title: "Why Kubernetes And Cloud Native"
+      description: "Why containers on many machines need an orchestrator, the desired state and the reconcile loop of controllers, and the CNCF, its project maturity levels, the Kubernetes community and the open standards OCI, CRI, CNI and CSI."
+      weight: 10
+      learningOutcomes:
+        - "Why Container Orchestration"
+        - "Declarative Desired State"
+        - "The CNCF And The Community"
+      maturity: draft
+      content:
+        - ref: ATS164
+          repository: "https://github.com/astrona-io/ATS164"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP031-STG002"
+      title: "Kubernetes Architecture"
+      description: "The API server, etcd, the scheduler and the controller manager; the kubelet, kube-proxy and the container runtime on each node; and a first local cluster with kind and its kubeconfig."
+      weight: 15
+      learningOutcomes:
+        - "The Control Plane"
+        - "Nodes, The Kubelet And The Container Runtime"
+        - "Create Your First Cluster With kind"
+      maturity: draft
+      content:
+        - ref: ATS165
+          repository: "https://github.com/astrona-io/ATS165"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP031-STG003"
+      title: "kubectl And The API"
+      description: "Contexts and the everyday kubectl commands get, describe, logs, exec and explain; objects in YAML with apiVersion, kind, metadata, spec and status; and namespaces, labels and selectors."
+      weight: 10
+      learningOutcomes:
+        - "kubectl Basics"
+        - "Objects And YAML Manifests"
+        - "Namespaces, Labels And Selectors"
+      maturity: draft
+      content:
+        - ref: ATS166
+          repository: "https://github.com/astrona-io/ATS166"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP031-STG004"
+      title: "Workloads"
+      description: "Pods and multi-container Pods, Deployments with rolling updates and rollbacks, Jobs, CronJobs and DaemonSets, and liveness and readiness probes with requests and limits."
+      weight: 25
+      learningOutcomes:
+        - "Pods"
+        - "Deployments, Rollouts And Rollbacks"
+        - "Jobs, CronJobs And DaemonSets"
+        - "Health Checks And Resources"
+      maturity: draft
+      content:
+        - ref: ATS167
+          repository: "https://github.com/astrona-io/ATS167"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP031-STG005"
+      title: "Networking, Configuration And Storage"
+      description: "Services and Service DNS names, HTTP routing with the Gateway API, ConfigMaps and Secrets as environment variables and files, and volumes with PersistentVolumeClaims and StorageClasses."
+      weight: 25
+      learningOutcomes:
+        - "Services And DNS"
+        - "Ingress And The Gateway API"
+        - "ConfigMaps And Secrets"
+        - "Volumes And Persistent Storage"
+      maturity: draft
+      content:
+        - ref: ATS168
+          repository: "https://github.com/astrona-io/ATS168"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP031-STG006"
+      title: "Delivering And Running Apps"
+      description: "Packaging with Helm charts and Kustomize overlays, GitOps delivery with Flux from a Git repository, and metrics, logs and the Horizontal Pod Autoscaler."
+      weight: 15
+      learningOutcomes:
+        - "Helm And Kustomize"
+        - "GitOps With Flux"
+        - "Observability And Autoscaling"
+      maturity: draft
+      content:
+        - ref: ATS169
+          repository: "https://github.com/astrona-io/ATS169"
+          path: "."
+          version: "0.1.0"
